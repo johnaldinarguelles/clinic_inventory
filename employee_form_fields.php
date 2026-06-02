@@ -1,0 +1,7 @@
+<div class="col-md-4"><label class="form-label">Employee No.</label><input name="employee_no" value="<?=e($x['employee_no'] ?? '')?>" class="form-control" maxlength="50"></div>
+<div class="col-md-4"><label class="form-label required">Surname</label><input name="surname" value="<?=e($x['surname'] ?? '')?>" class="form-control" required maxlength="100"></div>
+<div class="col-md-4"><label class="form-label required">First Name</label><input name="first_name" value="<?=e($x['first_name'] ?? '')?>" class="form-control" required maxlength="100"></div>
+<div class="col-md-3"><label class="form-label">Gender</label><select name="gender" class="form-select"><option></option><option <?=($x['gender']??'')==='Male'?'selected':''?>>Male</option><option <?=($x['gender']??'')==='Female'?'selected':''?>>Female</option></select></div>
+<div class="col-md-4"><label class="form-label">Section</label><input name="section" value="<?=e($x['section'] ?? '')?>" class="form-control" maxlength="120"></div>
+<div class="col-md-4"><label class="form-label">Office Assignment</label><input name="office_assignment" value="<?=e($x['office_assignment'] ?? '')?>" class="form-control" maxlength="150"></div>
+<div class="col-md-1 d-flex align-items-end"><div class="form-check"><input class="form-check-input" type="checkbox" name="is_active" value="1" <?=(!isset($x['is_active']) || $x['is_active'])?'checked':''?>><label class="form-check-label">Active</label></div></div>
